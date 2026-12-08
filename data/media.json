@@ -164,6 +164,26 @@
   ],
   "press": [
     {
+      "title": "The century-long campaign to sell Americans on the free market",
+      "url": "https://www.aol.com/articles/century-long-campaign-sell-americans-170006000.html",
+      "source": "AOL",
+      "date": "2026-12-08",
+      "scholar_ids": [
+        "angus-burgin"
+      ],
+      "featured": false
+    },
+    {
+      "title": "Κίνα: Η δοκιμασία ύψους 3 τρισ. δολαρίων για τον σχεδιασμό της διαδοχής – Η «κοινή ευημερία» του Πεκίνο",
+      "url": "https://www.ot.gr/2026/12/07/diethni/kina-i-dokimasia-ypsous-3-tris-dolarion-gia-ton-sxediasmo-tis-diadoxis-i-koini-eyimeria-tou-pekino/",
+      "source": "Οικονομικός Ταχυδρόμος",
+      "date": "2026-12-07",
+      "scholar_ids": [
+        "yuen-yuen-ang"
+      ],
+      "featured": false
+    },
+    {
       "title": "中美俄三巨头坐在了一起，世界正滑向大国共管吗?",
       "url": "https://www.wailaike.net/article/3570521",
       "source": "外来客网",
@@ -746,71 +766,50 @@
         "louis-hyman"
       ],
       "featured": false
-    },
-    {
-      "title": "The CCP Formula Behind China's Modernization",
-      "url": "https://www.kompas.id/artikel/pkc-formula-behind-china-modernization",
-      "source": "Kompas.Id",
-      "date": "2026-07-19",
-      "scholar_ids": [
-        "yuen-yuen-ang"
-      ],
-      "featured": false
-    },
-    {
-      "title": "Inside one major school's campaign to bring conservatives to campus",
-      "url": "https://www.wnd.com/2026/07/inside-one-major-schools-campaign-bring-conservatives-campus/",
-      "source": "WND",
-      "date": "2026-07-19",
-      "scholar_ids": [
-        "simon-halliday",
-        "louis-hyman"
-      ],
-      "featured": false
     }
   ],
   "substack_posts": [
+    {
+      "title": "Beyond Neoliberalism vs. Industrial Policy",
+      "url": "https://polytunity.substack.com/p/beyond-neoliberalism-vs-industrial",
+      "date": "2026-12-05",
+      "scholar_id": "yuen-yuen-ang",
+      "newsletter": "Polytunity"
+    },
+    {
+      "title": "Confiscating property is back",
+      "url": "https://www.programmablemutter.com/p/confiscating-property-is-back",
+      "date": "2026-12-02",
+      "scholar_id": "henry-farrell",
+      "newsletter": "Programmable Mutter"
+    },
+    {
+      "title": "Silicon Valley got just what it wanted on Jensen",
+      "url": "https://www.programmablemutter.com/p/silicon-valley-got-just-what-it-wanted",
+      "date": "2026-11-24",
+      "scholar_id": "henry-farrell",
+      "newsletter": "Programmable Mutter"
+    },
+    {
+      "title": "Polytunity at One: A Map of Our Journey",
+      "url": "https://polytunity.substack.com/p/polytunity-at-one-a-map-of-our-journey",
+      "date": "2026-11-23",
+      "scholar_id": "yuen-yuen-ang",
+      "newsletter": "Polytunity"
+    },
+    {
+      "title": "Manifest Destiny Was a Fairy Tale—Just Not for Native Americans",
+      "url": "https://polytunity.substack.com/p/manifest-destiny-fairy-tales-of-western-development",
+      "date": "2026-11-22",
+      "scholar_id": "yuen-yuen-ang",
+      "newsletter": "Polytunity"
+    },
     {
       "title": "AI agents are self-enacting storybooks of human culture",
       "url": "https://www.programmablemutter.com/p/ai-agents-are-frozen-knowledge-given",
       "date": "2026-11-16",
       "scholar_id": "henry-farrell",
       "newsletter": "Programmable Mutter"
-    },
-    {
-      "title": "Mike Harrison has won the Booker Prize",
-      "url": "https://www.programmablemutter.com/p/mike-harrison-has-won-the-booker",
-      "date": "2026-11-10",
-      "scholar_id": "henry-farrell",
-      "newsletter": "Programmable Mutter"
-    },
-    {
-      "title": "Stage before Script: Directed Improvisation in Yiwu",
-      "url": "https://polytunity.substack.com/p/yiwu-directed-improvisation",
-      "date": "2026-11-08",
-      "scholar_id": "yuen-yuen-ang",
-      "newsletter": "Polytunity"
-    },
-    {
-      "title": "The foreign policy “Blob” exists",
-      "url": "https://www.programmablemutter.com/p/the-foreign-policy-blob-exists",
-      "date": "2026-11-01",
-      "scholar_id": "henry-farrell",
-      "newsletter": "Programmable Mutter"
-    },
-    {
-      "title": "How Chinese Americans Reshaped the Ideas Used to Exclude Them",
-      "url": "https://polytunity.substack.com/p/chinese-americans-reshaped-ideas-used-to-exclude-them",
-      "date": "2026-10-29",
-      "scholar_id": "yuen-yuen-ang",
-      "newsletter": "Polytunity"
-    },
-    {
-      "title": "Floating Classrooms in a Sinking World",
-      "url": "https://polytunity.substack.com/p/floating-classrooms-in-a-sinking-world",
-      "date": "2026-10-23",
-      "scholar_id": "yuen-yuen-ang",
-      "newsletter": "Polytunity"
     },
     {
       "title": "Just One More Turn",
