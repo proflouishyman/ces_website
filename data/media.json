@@ -164,6 +164,16 @@
   ],
   "press": [
     {
+      "title": "O Brasil e os limites do poder americano",
+      "url": "https://www.assbrasiljornalistas.org/o-brasil-e-os-limites-do-poder-americano/",
+      "source": "Associação Brasileira dos Jornalistas",
+      "date": "2026-12-12",
+      "scholar_ids": [
+        "henry-farrell"
+      ],
+      "featured": false
+    },
+    {
       "title": "The century-long campaign to sell Americans on the free market",
       "url": "https://medium.com/stacker-news/the-century-long-campaign-to-sell-americans-on-the-free-market-b0eb10d69d8f",
       "source": "Medium",
@@ -755,16 +765,6 @@
         "henry-farrell"
       ],
       "featured": true
-    },
-    {
-      "title": "My Say: The World Cup and the world: 2026 edition",
-      "url": "https://theedgemalaysia.com/node/813953",
-      "source": "The Edge Malaysia",
-      "date": "2026-08-12",
-      "scholar_ids": [
-        "yuen-yuen-ang"
-      ],
-      "featured": false
     }
   ],
   "substack_posts": [
