@@ -164,6 +164,26 @@
   ],
   "press": [
     {
+      "title": "[Global Focus] Korea",
+      "url": "https://www.mk.co.kr/en/contributors/12234877",
+      "source": "매일경제",
+      "date": "2026-12-15",
+      "scholar_ids": [
+        "yuen-yuen-ang"
+      ],
+      "featured": false
+    },
+    {
+      "title": "NIMBY-YIMBY fights have defined California politics. Now they’re coming to Congress",
+      "url": "https://www.sfchronicle.com/politics/article/housing-california-congress-22574799.php",
+      "source": "San Francisco Chronicle",
+      "date": "2026-12-15",
+      "scholar_ids": [
+        "steven-teles"
+      ],
+      "featured": false
+    },
+    {
       "title": "O Brasil e os limites do poder americano",
       "url": "https://www.assbrasiljornalistas.org/o-brasil-e-os-limites-do-poder-americano/",
       "source": "Associação Brasileira dos Jornalistas",
@@ -741,26 +761,6 @@
       "url": "https://www.internazionale.it/magazine/henry-farrell/2026/08/27/sfuggire-alla-silicon-valley-con-philip-k-dick",
       "source": "Internazionale",
       "date": "2026-08-27",
-      "scholar_ids": [
-        "henry-farrell"
-      ],
-      "featured": true
-    },
-    {
-      "title": "Start Up No.2727: US tech blames China on datacentres, Yahoo tries yet again, the pain of login, Vision Pro jobs cut, and more",
-      "url": "https://theoverspill.blog/2026/08/26/ai-china-data-centres-opinion-start-up-2727/",
-      "source": "theoverspill.blog",
-      "date": "2026-08-26",
-      "scholar_ids": [
-        "henry-farrell"
-      ],
-      "featured": false
-    },
-    {
-      "title": "Twitter Broke the Left. X Will Break the Right.",
-      "url": "https://www.nytimes.com/2026/08/23/opinion/twitter-x-woke-1-elon-musk.html",
-      "source": "The New York Times",
-      "date": "2026-08-24",
       "scholar_ids": [
         "henry-farrell"
       ],
