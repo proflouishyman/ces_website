@@ -164,6 +164,16 @@
   ],
   "press": [
     {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-24",
+      "scholar_ids": [
+        "louis-hyman"
+      ],
+      "featured": false
+    },
+    {
       "title": "AI has finally arrived in Washington. Cue the political theater",
       "url": "https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/",
       "source": "The San Francisco Standard",
@@ -751,16 +761,6 @@
       "url": "https://www.corriere.it/economia/innovazione/26_agosto_31/malta-e-grecia-vendono-i-loro-dati-a-sam-altman-l-ai-compra-le-nostre-anime-chi-controlla-i-nuovi-sovrani-medievali-della-60e32086-a89c-4a4c-b27d-8c12277f8xlk.shtml",
       "source": "Corriere della Sera",
       "date": "2026-08-31",
-      "scholar_ids": [
-        "henry-farrell"
-      ],
-      "featured": true
-    },
-    {
-      "title": "Republicanos estão cometendo o mesmo erro dos democratas (Ezra Klein column)",
-      "url": "https://www1.folha.uol.com.br/colunas/ezra-klein/2026/08/politica-virou-refem-da-realidade-distorcida-das-redes-sociais.shtml",
-      "source": "Folha de S.Paulo",
-      "date": "2026-08-30",
       "scholar_ids": [
         "henry-farrell"
       ],
